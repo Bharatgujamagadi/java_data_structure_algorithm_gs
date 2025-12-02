@@ -6,7 +6,6 @@ public class ConnectedComponents {
 
     public static int countComponents(int n, int[][] edges) {
         if (n <= 0) return 0;
-
         List<Integer>[] adj = new ArrayList[n];
         for (int i = 0; i < n; i++) adj[i] = new ArrayList<>();
 

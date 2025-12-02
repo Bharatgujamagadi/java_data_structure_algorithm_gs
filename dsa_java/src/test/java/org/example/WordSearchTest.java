@@ -75,4 +75,5 @@ public class WordSearchTest {
         assertThat(WordSearch.exist(board, "A")).isFalse();
         assertThat(WordSearch.exist(board, "")).isTrue(); // empty word
     }
+
 }
