@@ -18,7 +18,6 @@ public class WordSearch {
         return false;
     }
 
-
     private static boolean dfs(char[][] board, int r, int c, String word, int idx) {
         if (idx == word.length()) return true; // matched all characters
         if (r < 0 || c < 0 || r >= board.length || c >= board[0].length) return false;

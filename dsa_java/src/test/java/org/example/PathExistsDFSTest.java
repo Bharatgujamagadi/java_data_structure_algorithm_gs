@@ -40,5 +40,4 @@ public class PathExistsDFSTest {
         int[][] edges = {{0,1},{1,2},{2,0},{2,3}}; // cycle between 0-1-2 and edge to 3
         assertTrue(GraphPath.pathExists(n, edges, 0, 3));
     }
-
 }

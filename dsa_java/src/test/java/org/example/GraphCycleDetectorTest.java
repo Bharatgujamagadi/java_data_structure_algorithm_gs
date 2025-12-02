@@ -29,5 +29,4 @@ public class GraphCycleDetectorTest {
         int[][] edges = {{0, 1}, {2, 3}}; // components {0,1}, {2,3}, {4}
         assertThat(GraphCycleDetector.hasCycle(n, edges)).isFalse();
     }
-
 }

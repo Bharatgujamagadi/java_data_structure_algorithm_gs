@@ -41,4 +41,5 @@ public class GraphCycleDetector {
         color[node] = 2;
         return false;
     }
+
 }

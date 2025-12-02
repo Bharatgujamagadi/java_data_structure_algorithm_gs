@@ -13,6 +13,7 @@ public class ConnectedComponentsTest {
         assertThat(ConnectedComponents.countComponents(n, edges)).isEqualTo(2);
     }
 
+
     @Test
     void noEdgesEachNodeIsComponent() {
         int n = 4;
