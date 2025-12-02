@@ -5,6 +5,8 @@ import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
 public class WordSearchTest {
     @Test
+
+
     void exampleABCCED() {
         char[][] board = {
                 {'A','B','C','E'},
